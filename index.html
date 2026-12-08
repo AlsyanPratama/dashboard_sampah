@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Pemantauan Limbah Ruang Bedah</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Pemantauan Limbah Ruang Bedah</h1>
+      <p>Kapasitas tempat sampah tiap ruangan, dipantau dari ESP32 lewat Firebase</p>
+    </div>
+    <div id="conn" class="conn"><span class="dot"></span><span id="connTxt">Menghubungkan…</span></div>
+  </header>
+
+  <div class="sum">
+    <div><span>Total tempat sampah</span><b id="nAll">0</b></div>
+    <div class="bad"><span>Penuh</span><b id="nFull">0</b></div>
+    <div class="warn"><span>Hampir penuh</span><b id="nWarn">0</b></div>
+    <div><span>Tidak merespons</span><b id="nOff">0</b></div>
+  </div>
+
+  <div id="alerts"></div>
+  <div class="chips" id="chips" role="group" aria-label="Filter ruangan"></div>
+  <div class="grid" id="grid"></div>
+  <footer id="foot"></footer>
+</div>
+
+<!-- urutan penting: config, datasource, ui, app -->
+<script src="js/config.js"></script>
+<script src="js/datasource.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
